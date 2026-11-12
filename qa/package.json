@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit": "node audit.mjs",
+    "interact": "node interact.mjs",
+    "galleries": "node galleries.mjs",
+    "screenshots": "node shots.mjs reports/screenshots",
+    "accessibility": "node axe.mjs"
+  },
+  "dependencies": {
+    "lighthouse": "13.6.0",
+    "playwright-core": "1.65.0",
+    "axe-core": "4.14.0"
+  }
+}

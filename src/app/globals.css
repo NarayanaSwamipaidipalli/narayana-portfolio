@@ -1,0 +1,289 @@
+@import "tailwindcss";
+
+/* Theme is driven by [data-theme] on <html> (set before paint in layout.tsx). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ------------------------------------------------------------------
+   Design tokens — see DESIGN_SYSTEM.md for rationale and contrast data.
+   Base palette: UI/UX Pro Max "API Developer Portal" dark surfaces,
+   accent swapped from green to electric blue + violet.
+------------------------------------------------------------------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #020617;
+  --bg-soft: #050c1f;
+  --surface: rgb(15 23 42 / 0.55);
+  --surface-solid: #0b1224;
+  --surface-2: rgb(30 41 59 / 0.55);
+  --line: rgb(148 163 184 / 0.14);
+  --line-strong: rgb(148 163 184 / 0.3);
+  --fg: #f8fafc;
+  --fg-soft: #cbd5e1;
+  --fg-muted: #94a3b8;
+  --blue: #60a5fa;
+  --indigo: #818cf8;
+  --violet: #a78bfa;
+  --ring: #60a5fa;
+  --glow-blue: rgb(37 99 235 / 0.38);
+  --glow-violet: rgb(124 58 237 / 0.32);
+  --grid-line: rgb(148 163 184 / 0.075);
+  --tone-done: #4ade80;
+  --tone-progress: #60a5fa;
+  --tone-validation: #fbbf24;
+  --code-key: #93c5fd;
+  --code-string: #86efac;
+  --code-keyword: #c4b5fd;
+  --code-punct: #94a3b8;
+  /* Form-field outline: >= 3:1 against card and page (WCAG 1.4.11). */
+  --field-border: #64748b;
+  --danger: #fca5a5;
+  --shadow-card: 0 1px 0 0 rgb(255 255 255 / 0.04) inset, 0 24px 48px -24px rgb(0 0 0 / 0.6);
+}
+
+:root:not([data-theme]),
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-soft: #f8fafc;
+  --surface: rgb(255 255 255 / 0.72);
+  --surface-solid: #ffffff;
+  --surface-2: rgb(226 232 240 / 0.6);
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
+  --fg: #0f172a;
+  --fg-soft: #334155;
+  --fg-muted: #475569;
+  --blue: #2563eb;
+  --indigo: #4338ca;
+  --violet: #6d28d9;
+  --ring: #2563eb;
+  --glow-blue: rgb(59 130 246 / 0.2);
+  --glow-violet: rgb(139 92 246 / 0.18);
+  --grid-line: rgb(15 23 42 / 0.055);
+  --tone-done: #15803d;
+  --tone-progress: #1d4ed8;
+  --tone-validation: #b45309;
+  --code-key: #1d4ed8;
+  --code-string: #166534;
+  --code-keyword: #6d28d9;
+  --code-punct: #475569;
+  --field-border: #64748b;
+  --danger: #b91c1c;
+  --shadow-card: 0 1px 2px 0 rgb(15 23 42 / 0.04), 0 24px 48px -28px rgb(15 23 42 / 0.25);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-surface: var(--surface);
+  --color-surface-solid: var(--surface-solid);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-fg-soft: var(--fg-soft);
+  --color-fg-muted: var(--fg-muted);
+  --color-blue: var(--blue);
+  --color-indigo: var(--indigo);
+  --color-violet: var(--violet);
+  --color-ring: var(--ring);
+  --color-tone-done: var(--tone-done);
+  --color-tone-progress: var(--tone-progress);
+  --color-tone-validation: var(--tone-validation);
+  --color-code-key: var(--code-key);
+  --color-code-string: var(--code-string);
+  --color-code-keyword: var(--code-keyword);
+  --color-code-punct: var(--code-punct);
+  --color-field-border: var(--field-border);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-intro: intro 0.8s var(--ease-out-expo) both;
+  --animate-intro-heading: intro-heading 0.8s var(--ease-out-expo) both;
+  --animate-intro-fade: intro-fade 1s ease-out both;
+
+  @keyframes intro {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes intro-fade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes intro-heading {
+    from { transform: translateY(14px); }
+    to { transform: none; }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Sticky header must never cover focused/targeted content (WCAG 2.4.11). */
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgb(96 165 250 / 0.3);
+    color: var(--fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Remove the 300ms tap delay & grey flash on mobile. */
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-inline: 1rem;
+  @media (width >= 40rem) {
+    padding-inline: 1.5rem;
+  }
+  @media (width >= 64rem) {
+    padding-inline: 2rem;
+  }
+}
+
+/* Controlled glassmorphism: used only for nav, cards and the menu. */
+@utility glass {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(100deg, var(--blue) 0%, var(--indigo) 50%, var(--violet) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@utility card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+/* Faint engineering grid, faded out toward the edges. */
+@utility bg-grid {
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Cursor-following highlight for interactive cards (see SpotlightCard). */
+@utility spotlight {
+  position: relative;
+  isolation: isolate;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 300ms ease-out;
+    background: radial-gradient(
+      420px circle at var(--spot-x, 50%) var(--spot-y, 0%),
+      var(--glow-blue),
+      transparent 65%
+    );
+  }
+  &:hover::before {
+    opacity: 0.55;
+  }
+}
+
+/* Theme switch: avoid every element tweening colours at once. */
+.theme-switching,
+.theme-switching * {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* One-time reveals use the browser compositor rather than JS animation frames. */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition-property: opacity, transform;
+}
+[data-reveal][data-visible="true"] {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}

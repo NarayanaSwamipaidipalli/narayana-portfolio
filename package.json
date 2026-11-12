@@ -1,0 +1,38 @@
+{
+  "name": "narayana-portfolio",
+  "version": "0.1.0",
+  "description": "Personal developer portfolio of Paidipalem Narayana Swami — Next.js static export.",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/check-images.mjs && node scripts/check-config.mjs",
+    "prepare:images": "node scripts/prepare-images.mjs",
+    "build": "next build",
+    "preview": "node scripts/preview.mjs",
+    "start": "node scripts/preview.mjs",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "npm --prefix qa run interact",
+    "check": "npm run typecheck && npm run lint && npm run build && npm test"
+  },
+  "dependencies": {
+    "lucide-react": "^1.72.0",
+    "motion": "^14.13.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

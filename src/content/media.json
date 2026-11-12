@@ -1,0 +1,170 @@
+{
+  "profile": {
+    "width": 400,
+    "height": 400,
+    "variants": [
+      {
+        "src": "/images/optimized/profile-96.webp",
+        "width": 96,
+        "bytes": 1652
+      },
+      {
+        "src": "/images/optimized/profile-192.webp",
+        "width": 192,
+        "bytes": 3664
+      },
+      {
+        "src": "/images/optimized/profile-400.webp",
+        "width": 400,
+        "bytes": 9906
+      }
+    ]
+  },
+  "doxera-home": {
+    "width": 1560,
+    "height": 870,
+    "variants": [
+      {
+        "src": "/images/optimized/doxera-home-480.webp",
+        "width": 480,
+        "bytes": 10278
+      },
+      {
+        "src": "/images/optimized/doxera-home-960.webp",
+        "width": 960,
+        "bytes": 26980
+      },
+      {
+        "src": "/images/optimized/doxera-home-1560.webp",
+        "width": 1560,
+        "bytes": 46720
+      }
+    ]
+  },
+  "doxera-tools": {
+    "width": 1560,
+    "height": 870,
+    "variants": [
+      {
+        "src": "/images/optimized/doxera-tools-480.webp",
+        "width": 480,
+        "bytes": 10708
+      },
+      {
+        "src": "/images/optimized/doxera-tools-960.webp",
+        "width": 960,
+        "bytes": 33050
+      },
+      {
+        "src": "/images/optimized/doxera-tools-1560.webp",
+        "width": 1560,
+        "bytes": 71850
+      }
+    ]
+  },
+  "doxera-billing": {
+    "width": 1560,
+    "height": 870,
+    "variants": [
+      {
+        "src": "/images/optimized/doxera-billing-480.webp",
+        "width": 480,
+        "bytes": 9462
+      },
+      {
+        "src": "/images/optimized/doxera-billing-960.webp",
+        "width": 960,
+        "bytes": 28860
+      },
+      {
+        "src": "/images/optimized/doxera-billing-1560.webp",
+        "width": 1560,
+        "bytes": 62772
+      }
+    ]
+  },
+  "doxera-account": {
+    "width": 1560,
+    "height": 870,
+    "variants": [
+      {
+        "src": "/images/optimized/doxera-account-480.webp",
+        "width": 480,
+        "bytes": 5958
+      },
+      {
+        "src": "/images/optimized/doxera-account-960.webp",
+        "width": 960,
+        "bytes": 17262
+      },
+      {
+        "src": "/images/optimized/doxera-account-1560.webp",
+        "width": 1560,
+        "bytes": 36146
+      }
+    ]
+  },
+  "aveno-library": {
+    "width": 945,
+    "height": 1936,
+    "variants": [
+      {
+        "src": "/images/optimized/aveno-library-240.webp",
+        "width": 240,
+        "bytes": 6116
+      },
+      {
+        "src": "/images/optimized/aveno-library-480.webp",
+        "width": 480,
+        "bytes": 13974
+      },
+      {
+        "src": "/images/optimized/aveno-library-945.webp",
+        "width": 945,
+        "bytes": 29552
+      }
+    ]
+  },
+  "aveno-recent": {
+    "width": 945,
+    "height": 1936,
+    "variants": [
+      {
+        "src": "/images/optimized/aveno-recent-240.webp",
+        "width": 240,
+        "bytes": 3118
+      },
+      {
+        "src": "/images/optimized/aveno-recent-480.webp",
+        "width": 480,
+        "bytes": 7014
+      },
+      {
+        "src": "/images/optimized/aveno-recent-945.webp",
+        "width": 945,
+        "bytes": 15228
+      }
+    ]
+  },
+  "aveno-settings": {
+    "width": 945,
+    "height": 1936,
+    "variants": [
+      {
+        "src": "/images/optimized/aveno-settings-240.webp",
+        "width": 240,
+        "bytes": 11152
+      },
+      {
+        "src": "/images/optimized/aveno-settings-480.webp",
+        "width": 480,
+        "bytes": 27152
+      },
+      {
+        "src": "/images/optimized/aveno-settings-945.webp",
+        "width": 945,
+        "bytes": 56650
+      }
+    ]
+  }
+}
