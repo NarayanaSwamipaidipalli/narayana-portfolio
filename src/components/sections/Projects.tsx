@@ -25,7 +25,7 @@ export function Projects() {
             index="03"
             eyebrow="Featured projects"
             title="Things I've built."
-            description="Two products I'm actively building — a native Android reader and a full-stack document platform — plus a smaller Android utility."
+            description="Android apps, games, full-stack tools, AI experiments and open-source work. Each project is labelled by its actual development or validation status."
           />
         </Reveal>
 
