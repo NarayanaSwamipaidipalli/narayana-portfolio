@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { BookOpen, Calculator, FileStack, BrainCircuit, ListTodo, Crown, Droplets, Grid3X3, Car, FlaskConical, PanelsTopLeft, Cat, GitPullRequest } from "lucide-react";
+import { BookOpen, FileStack, BrainCircuit, ListTodo, Crown, Droplets, Grid3X3, Car, FlaskConical, PanelsTopLeft, GitPullRequest } from "lucide-react";
 import type { Screenshot } from "./media";
 
 export type ProjectStatus = {
@@ -213,21 +213,6 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    slug: "ai-cat-bots",
-    name: "AI Cat Bot Experiments",
-    category: "AI Prototypes",
-    summary: "Small conversational AI application experiments.",
-    description: "Two experimental repositories exploring chatbot application concepts; included as prototypes rather than production services.",
-    features: ["Conversational UI experiments","Prototype iterations"],
-    stack: ["AI prototyping"],
-    status: { label: "Experimental prototypes", tone: "progress" },
-    icon: Cat,
-    frame: "browser",
-    links: {},
-    linkNote: "Private or unpublished project source",
-    featured: false,
-  },
-  {
     slug: "paperclip-contribution",
     name: "Paperclip Open-Source Contribution",
     category: "Open-Source Engineering",
@@ -239,22 +224,6 @@ export const projects: Project[] = [
     icon: GitPullRequest,
     frame: "browser",
     links: { github: "https://github.com/paperclipai/paperclip/pull/20753" },
-    featured: false,
-  },
-  {
-    slug: "calculator",
-    name: "Android Calculator",
-    category: "Android Utility",
-    summary: "A Java-based Android calculator with arithmetic and scientific operations.",
-    description:
-      "A calculator for everyday arithmetic and scientific operations, written in Java with XML layouts in Android Studio.",
-    features: ["Arithmetic operations", "Scientific operations", "XML-based layouts"],
-    stack: ["Java", "XML", "Android Studio"],
-    status: { label: "Completed", tone: "done" },
-    icon: Calculator,
-    frame: "phone",
-    links: {},
-    linkNote: "Repository not published yet",
     featured: false,
   },
 ];
