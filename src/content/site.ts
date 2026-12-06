@@ -8,12 +8,12 @@ export const site = {
   name: "Paidipalem Narayana Swami",
   shortName: "Narayana Swami",
   initials: "NS",
-  title: "Software Developer | Android Developer | Full-Stack Developer",
+  title: "Software Developer | Android, Full-Stack & AI Projects",
   roles: ["Software Developer", "Android Developer", "Full-Stack Developer"],
   description:
-    "I'm a third-year Computer Science Engineering student passionate about Android development, full-stack applications, and building useful software products.",
+    "I'm a third-year Computer Science Engineering student building Android apps, games, full-stack software and supervised AI prototypes. I focus on practical implementation, testing and honest release readiness.",
   seoDescription:
-    "Portfolio of Paidipalem Narayana Swami — B.Tech CSE student and software developer building Android apps and full-stack web applications.",
+    "Portfolio of Paidipalem Narayana Swami — B.Tech CSE student building Android apps, games, full-stack products, AI prototypes and open-source contributions.",
   location: "Andhra Pradesh, India",
   email: "roughnarayana@gmail.com",
   links: {
