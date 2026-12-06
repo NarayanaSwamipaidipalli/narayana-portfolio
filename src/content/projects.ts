@@ -92,7 +92,7 @@ export const projects: Project[] = [
       { asset: "doxera-billing", label: "Billing", alt: "Doxera billing interface and subscription plan cards; private billing details concealed" },
       { asset: "doxera-account", label: "Account", alt: "Doxera account settings interface; identity, membership and account values concealed" },
     ],
-    links: { github: "https://github.com/NarayanaSwamipaidipalli/Doxera" },
+    links: { github: "https://github.com/NarayanaSwamipaidipalli/Doxera", demo: "https://doxerapdf.com" },
     featured: true,
   },
   {
